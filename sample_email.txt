@@ -1,0 +1,19 @@
+From: IT Support <support@example-security.test>
+Reply-To: verify-account@example-mail.test
+Subject: URGENT: Password expires today
+
+Hello employee,
+
+Your mailbox will be disabled today unless you confirm your account.
+Review the information at: https://example.com/account-review
+
+If you have questions, reply to verify-account@example-mail.test.
+
+Regards,
+IT Help Desk
+
+---
+TRAINING DATA ONLY:
+This is a fictional email for a defensive lab. The domains use reserved
+.test/example names and the URL is a harmless example placeholder.
+Do not send this message or interact with links in suspicious real emails.
